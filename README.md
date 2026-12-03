@@ -42,7 +42,8 @@ Build against the same Artoo release you run it in: list it first in `artoo-vers
 1. Give the repository the topic `artoo-plugin`, which is how the Plugins page's **Discover** finds it. Its description
    is the row's line, its README the plugin's page, and its stars and downloads the facts beside them.
 2. Push a tag such as `v0.1.0`. The workflow builds every target for every release in `artoo-versions.txt` and attaches
-   `<id>-<artoo-version>-<target>.zip` to a GitHub release.
+   `<id>-sdk<N>-<target>.zip` to a GitHub release, `N` the plugin SDK that Artoo release ships: one build serves every
+   Artoo with the same SDK (before SDK 3, `<id>-<artoo-version>-<target>.zip`).
 
-When Artoo ships a new release, add it to `artoo-versions.txt` and tag again: a plugin with no build for a release stays
-off there until it has one.
+When Artoo ships a release with a new plugin SDK, add it to `artoo-versions.txt` and tag again: a plugin with no build
+for that SDK stays off there until it has one. A release that keeps the SDK needs nothing.
