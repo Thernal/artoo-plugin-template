@@ -44,6 +44,8 @@ fn install(cx: &mut App) {
                 order: 50,
                 badge: None,
                 count: None,
+                actions: None,
+                level: None,
                 view: view.into(),
                 opened: Rc::new(|_| {}),
                 closed: Rc::new(|_| {}),
